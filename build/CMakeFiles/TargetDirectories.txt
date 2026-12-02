@@ -1,0 +1,10 @@
+C:/Users/Jean Purizaga/Downloads/Juego_limpio/Juego/build/CMakeFiles/Juego.dir
+C:/Users/Jean Purizaga/Downloads/Juego_limpio/Juego/build/CMakeFiles/INSTALL.dir
+C:/Users/Jean Purizaga/Downloads/Juego_limpio/Juego/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/Jean Purizaga/Downloads/Juego_limpio/Juego/build/CMakeFiles/ZERO_CHECK.dir
+C:/Users/Jean Purizaga/Downloads/Juego_limpio/Juego/build/external/glfw-3.5.1/CMakeFiles/uninstall.dir
+C:/Users/Jean Purizaga/Downloads/Juego_limpio/Juego/build/external/glfw-3.5.1/CMakeFiles/INSTALL.dir
+C:/Users/Jean Purizaga/Downloads/Juego_limpio/Juego/build/external/glfw-3.5.1/CMakeFiles/ALL_BUILD.dir
+C:/Users/Jean Purizaga/Downloads/Juego_limpio/Juego/build/external/glfw-3.5.1/src/CMakeFiles/glfw.dir
+C:/Users/Jean Purizaga/Downloads/Juego_limpio/Juego/build/external/glfw-3.5.1/src/CMakeFiles/update_mappings.dir
+C:/Users/Jean Purizaga/Downloads/Juego_limpio/Juego/build/external/glfw-3.5.1/src/CMakeFiles/INSTALL.dir
